@@ -1,4 +1,5 @@
 In this blog post, we will share with you some tips on how to pass the Microsoft AI-900 exam with less effort. This exam is required for those who want to earn the Microsoft Certified: Azure AI Fundamentals certification.
+
 ![Learn With Grades4Sure](https://www.linkpicture.com/q/l11.jpg)
 
 ## Understand The Exam Format
@@ -17,6 +18,7 @@ With Passin1DAY's Microsoft Azure AI Fundamentals study guide, you can be confid
 
 ## Use Practice Tests
 There is no doubt that practice tests are one of the most effective ways to prepare for any exam. This is especially true for the Microsoft AI-900 Azure AI Fundamentals exam. Passin1DAY offers a comprehensive study guide that includes a practice test. This guide is designed to help you pass the exam on your first try.
+
 ![Learn With Grades4Sure](https://www.linkpicture.com/q/l12.jpg)
 
 The Passin1DAY study guide includes a practice test with over 200 questions. This test is designed to help you prepare for the Microsoft AI-900 exam. The guide also includes a detailed answer key that explains each answer in detail.
